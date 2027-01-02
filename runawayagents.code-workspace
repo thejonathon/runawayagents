@@ -6,6 +6,7 @@
     }
   ],
   "settings": {
+    "accessibility.dimUnfocused.enabled": true,
     "files.exclude": {
       "**/__pycache__": true,
       "**/.pytest_cache": true
